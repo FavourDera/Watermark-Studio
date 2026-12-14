@@ -1,0 +1,6 @@
+{
+  "name": "Watermark Studio",
+  "description": "Private, browser-based batch image watermarking studio with text and logo overlays, orientation presets, before-and-after comparison, and ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
